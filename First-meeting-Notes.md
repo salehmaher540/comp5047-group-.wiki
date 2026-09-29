@@ -1,2 +1,2 @@
 Welcome to the comp5047-group- wiki
-<img width="3223" height="5710" alt="IMG_0580" src="https://github.com/user-attachments/assets/82a41ebc-67f7-499e-a5dd-86b68a327b6a" />
+<img width="3223" height="5710" alt="IMG_0580" src="https://github.com/user-attachments/assets/3cbf49fd-87f6-4310-a557-defd9a7890bf" />
